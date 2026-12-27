@@ -2,8 +2,12 @@
 
 I build with AI and write about it on X: [@Eliffanny](https://x.com/Eliffanny)
 
-I'm starting to fix bugs in open-source projects here. I work with Claude and say so in every pull request. Each fix comes with the steps to reproduce the bug and a note on what was tested and what wasn't.
+I fix bugs in open-source projects. I work with Claude and say so in every pull request. Each fix comes with the steps to reproduce the bug and a note on what was tested and what wasn't.
 
 ## Merged in open source
 
-Nothing yet. Merged pull requests will be listed here with links.
+| Project | What was broken | Pull request |
+|---|---|---|
+| **claude-mem**<br>124k stars | Search in archived conversations found nothing for words in Chinese and Japanese. | [#8310](https://github.com/thedotmack/claude-mem/pull/8310) |
+
+More pull requests are in review.
