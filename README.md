@@ -8,6 +8,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 
 | Project | What was broken | Pull request |
 |---|---|---|
+| **claude-mem**<br>124k stars | Searching for a whole month or year left out almost everything inside it. | [#8319](https://github.com/thedotmack/claude-mem/pull/8319) |
 | **claude-mem**<br>124k stars | File search missed names such as `Résumé.md` or `회의록.md` when the disk stores letters and accents separately, as macOS can. | [#8316](https://github.com/thedotmack/claude-mem/pull/8316) |
 | **claude-mem**<br>124k stars | Search in archived conversations found nothing for words in Chinese and Japanese. | [#8310](https://github.com/thedotmack/claude-mem/pull/8310) |
 
