@@ -18,6 +18,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **fastfetch**<br>26k stars | The week number changed on the weekday of 1 January instead of on Monday. | [#2921](https://github.com/fastfetch-cli/fastfetch/pull/2921) |
 | **Buzz** (offline transcription)<br>24k stars | Subtitles of `wedding_speech.mp4` were saved over the ones of `wedding.mp4`. | [#1786](https://github.com/chidiwilliams/buzz/pull/1786) |
 | **ImageMagick**<br>18k stars | Arabic and Hebrew captions came out as an empty picture. | [#9309](https://github.com/ImageMagick/ImageMagick/pull/9309) |
+| **PPSSPP** (PSP emulator)<br>15k stars | The on-screen keyboard could not write many everyday Korean words. | [#23664](https://github.com/hrydgard/ppsspp/pull/23664) |
 | **Luna-Translator**<br>8.7k stars | Downloaded subtitles were cut after "St." and "Dr.", in the middle of a sentence. | [#238](https://github.com/VUILabsAI/Luna-Translator/pull/238) |
 | **Excel MCP server**<br>4.4k stars | Text formulas cut one character too many after the letter "ß". | [#409](https://github.com/haris-musa/excel-mcp-server/pull/409) |
 | **GTSAM** (robot mapping)<br>3.8k stars | Showing a robot's path froze the program with the default settings. | [#3096](https://github.com/borglab/gtsam/pull/3096) |
