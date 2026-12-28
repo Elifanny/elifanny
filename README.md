@@ -13,7 +13,13 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **claude-mem**<br>124k stars | Search in archived conversations found nothing for words in Chinese and Japanese. | [#8310](https://github.com/thedotmack/claude-mem/pull/8310) |
 | **KOReader** (e-book reader)<br>32k stars | 105 hours of reading time were shown as 15 hours. | [#16651](https://github.com/koreader/koreader/pull/16651) |
 | **kitty** (terminal)<br>36k stars | Picking a link with the keyboard added a character that follows it, such as `<` or a quote. | [#11257](https://github.com/kovidgoyal/kitty/pull/11257) |
+| **Readest** (e-book reader)<br>28k stars | Book descriptions lost letters in the list view: "Café" was shown as "Caf". | [#9924](https://github.com/readest/readest/pull/9924) |
+| **calibre** (e-book manager)<br>27k stars | Smart quotes turned the wrong way after italic text. | [#3649](https://github.com/kovidgoyal/calibre/pull/3649) |
 | **fastfetch**<br>26k stars | The week number changed on the weekday of 1 January instead of on Monday. | [#2921](https://github.com/fastfetch-cli/fastfetch/pull/2921) |
+| **Buzz** (offline transcription)<br>24k stars | Subtitles of `wedding_speech.mp4` were saved over the ones of `wedding.mp4`. | [#1786](https://github.com/chidiwilliams/buzz/pull/1786) |
+| **ImageMagick**<br>18k stars | Arabic and Hebrew captions came out as an empty picture. | [#9309](https://github.com/ImageMagick/ImageMagick/pull/9309) |
 | **Luna-Translator**<br>8.7k stars | Downloaded subtitles were cut after "St." and "Dr.", in the middle of a sentence. | [#238](https://github.com/VUILabsAI/Luna-Translator/pull/238) |
+| **Excel MCP server**<br>4.4k stars | Text formulas cut one character too many after the letter "ß". | [#409](https://github.com/haris-musa/excel-mcp-server/pull/409) |
+| **GTSAM** (robot mapping)<br>3.8k stars | Showing a robot's path froze the program with the default settings. | [#3096](https://github.com/borglab/gtsam/pull/3096) |
 
 More pull requests are in review.
