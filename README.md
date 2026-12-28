@@ -22,6 +22,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **NiceGUI** (web apps in Python)<br>16k stars | Limits for dragging 3D objects failed as soon as they used `Math.max` or another function. | [#6725](https://github.com/zauberzeug/nicegui/pull/6725) |
 | **PPSSPP** (PSP emulator)<br>15k stars | The on-screen keyboard could not write many everyday Korean words. | [#23664](https://github.com/hrydgard/ppsspp/pull/23664) |
 | **Luna-Translator**<br>8.7k stars | Downloaded subtitles were cut after "St." and "Dr.", in the middle of a sentence. | [#238](https://github.com/VUILabsAI/Luna-Translator/pull/238) |
+| **folium** (maps in Python)<br>7.4k stars | The map with a time slider in the documentation showed January 1970 instead of 2016 to 2019. | [#2537](https://github.com/python-visualization/folium/pull/2537) |
 | **Excel MCP server**<br>4.4k stars | Text formulas cut one character too many after the letter "ß". | [#409](https://github.com/haris-musa/excel-mcp-server/pull/409) |
 | **GTSAM** (robot mapping)<br>3.8k stars | Showing a robot's path froze the program with the default settings. | [#3096](https://github.com/borglab/gtsam/pull/3096) |
 
