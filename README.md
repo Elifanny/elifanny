@@ -13,6 +13,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **claude-mem**<br>124k stars | Search in archived conversations found nothing for words in Chinese and Japanese. | [#8310](https://github.com/thedotmack/claude-mem/pull/8310) |
 | **KOReader** (e-book reader)<br>32k stars | 105 hours of reading time were shown as 15 hours. | [#16651](https://github.com/koreader/koreader/pull/16651) |
 | **kitty** (terminal)<br>36k stars | Picking a link with the keyboard added a character that follows it, such as `<` or a quote. | [#11257](https://github.com/kovidgoyal/kitty/pull/11257) |
+| **fastfetch**<br>26k stars | The week number changed on the weekday of 1 January instead of on Monday. | [#2921](https://github.com/fastfetch-cli/fastfetch/pull/2921) |
 | **Luna-Translator**<br>8.7k stars | Downloaded subtitles were cut after "St." and "Dr.", in the middle of a sentence. | [#238](https://github.com/VUILabsAI/Luna-Translator/pull/238) |
 
 More pull requests are in review.
