@@ -18,6 +18,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **calibre** (e-book manager)<br>27k stars | Smart quotes turned the wrong way after italic text. | [#3649](https://github.com/kovidgoyal/calibre/pull/3649) |
 | **fastfetch**<br>26k stars | The week number changed on the weekday of 1 January instead of on Monday. | [#2921](https://github.com/fastfetch-cli/fastfetch/pull/2921) |
 | **Buzz** (offline transcription)<br>24k stars | Subtitles of `wedding_speech.mp4` were saved over the ones of `wedding.mp4`. | [#1786](https://github.com/chidiwilliams/buzz/pull/1786) |
+| **pyvideotrans** (video translation)<br>20k stars | Russian, Greek and Polish subtitles were cut in the middle of a word. | [#1669](https://github.com/jianchang512/pyvideotrans/pull/1669) |
 | **ImageMagick**<br>18k stars | Arabic and Hebrew captions came out as an empty picture. | [#9309](https://github.com/ImageMagick/ImageMagick/pull/9309) |
 | **NiceGUI** (web apps in Python)<br>16k stars | Limits for dragging 3D objects failed as soon as they used `Math.max` or another function. | [#6725](https://github.com/zauberzeug/nicegui/pull/6725) |
 | **PPSSPP** (PSP emulator)<br>15k stars | The on-screen keyboard could not write many everyday Korean words. | [#23664](https://github.com/hrydgard/ppsspp/pull/23664) |
@@ -25,5 +26,6 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **folium** (maps in Python)<br>7.4k stars | The map with a time slider in the documentation showed January 1970 instead of 2016 to 2019. | [#2537](https://github.com/python-visualization/folium/pull/2537) |
 | **Excel MCP server**<br>4.4k stars | Text formulas cut one character too many after the letter "ß". | [#409](https://github.com/haris-musa/excel-mcp-server/pull/409) |
 | **GTSAM** (robot mapping)<br>3.8k stars | Showing a robot's path froze the program with the default settings. | [#3096](https://github.com/borglab/gtsam/pull/3096) |
+| **Traccar** (GPS tracking, web app)<br>1.2k stars | Reports could not be saved to Excel when two vehicles had similar long names. | [#2185](https://github.com/traccar/traccar-web/pull/2185) |
 
 More pull requests are in review.
