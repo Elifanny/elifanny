@@ -28,13 +28,16 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **pi-web** (web UI for a coding agent)<br>9.8k stars | Version 1.10 in a file was shown as 1.1. | [#2409](https://github.com/agegr/pi-web/pull/2409) |
 | **pi-web** (web UI for a coding agent)<br>9.8k stars | One click on a switch rewrote an agent's settings file and deleted its comments. | [#2457](https://github.com/agegr/pi-web/pull/2457) |
 | **GeoLibre** (maps and GIS)<br>9.5k stars | Form questions in Russian, Chinese or Arabic became columns named `field_2`, `field_3`. | [#4379](https://github.com/opengeos/GeoLibre/pull/4379) |
+| **GeoLibre** (maps and GIS)<br>9.5k stars | PDF handouts printed Russian, Chinese and Arabic text as wrong letters. | [#4407](https://github.com/opengeos/GeoLibre/pull/4407) |
 | **Luna-Translator**<br>8.7k stars | Downloaded subtitles were cut after "St." and "Dr.", in the middle of a sentence. | [#238](https://github.com/VUILabsAI/Luna-Translator/pull/238) |
 | **ACE Music** (AI music)<br>8.6k stars | A song of 1:59.7 was shown as 1:60. | [#345](https://github.com/ACE-Music/ACE-Music-V1-Flash/pull/345) |
 | **folium** (maps in Python)<br>7.4k stars | The map with a time slider in the documentation showed January 1970 instead of 2016 to 2019. | [#2537](https://github.com/python-visualization/folium/pull/2537) |
+| **folium** (maps in Python)<br>7.4k stars | The time slider showed the day before to readers in America. | [#2543](https://github.com/python-visualization/folium/pull/2543) |
 | **LibreCAD** (2D drawings)<br>6.8k stars | Files for laser cutters lost the rotation, size and rows of repeated parts. | [#3467](https://github.com/LibreCAD/LibreCAD/pull/3467) |
 | **docx** (Word files in JavaScript)<br>6k stars | Arabic and Hebrew paragraphs from a web page were indented on the wrong side. | [#4076](https://github.com/dolanmiu/docx/pull/4076) |
 | **audio.cpp** (speech and audio AI)<br>5.2k stars | Subtitle times were guessed from the length of the text instead of taken from the speech. | [#1962](https://github.com/0xShug0/audio.cpp/pull/1962) |
 | **audio.cpp** (speech and audio AI)<br>5.2k stars | Subtitles were split inside numbers such as 1,250,000. | [#1975](https://github.com/0xShug0/audio.cpp/pull/1975) |
+| **audio.cpp** (speech and audio AI)<br>5.2k stars | Subtitles lost the minus of -12°C and cut emoji in half. | [#1980](https://github.com/0xShug0/audio.cpp/pull/1980) |
 | **gptme** (AI agent)<br>4.6k stars | Chats with Russian or Chinese names were all exported as `-.md`. | [#7599](https://github.com/gptme/gptme/pull/7599) |
 | **Excel MCP server**<br>4.4k stars | Text formulas cut one character too many after the letter "ß". | [#409](https://github.com/haris-musa/excel-mcp-server/pull/409) |
 | **GTSAM** (robot mapping)<br>3.8k stars | Showing a robot's path froze the program with the default settings. | [#3096](https://github.com/borglab/gtsam/pull/3096) |
