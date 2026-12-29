@@ -24,13 +24,19 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **NiceGUI** (web apps in Python)<br>16k stars | Limits for dragging 3D objects failed as soon as they used `Math.max` or another function. | [#6725](https://github.com/zauberzeug/nicegui/pull/6725) |
 | **Dozzle** (Docker logs)<br>15k stars | MySQL 8 startup lines were hidden inside the warning before them. | [#5996](https://github.com/amir20/dozzle/pull/5996) |
 | **PPSSPP** (PSP emulator)<br>15k stars | The on-screen keyboard could not write many everyday Korean words. | [#23664](https://github.com/hrydgard/ppsspp/pull/23664) |
+| **PPSSPP** (PSP emulator)<br>15k stars | Game search was case-sensitive for Cyrillic, Greek and accented letters. | [#23669](https://github.com/hrydgard/ppsspp/pull/23669) |
+| **pi-web** (web UI for a coding agent)<br>9.8k stars | Version 1.10 in a file was shown as 1.1. | [#2409](https://github.com/agegr/pi-web/pull/2409) |
+| **GeoLibre** (maps and GIS)<br>9.5k stars | Form questions in Russian, Chinese or Arabic became columns named `field_2`, `field_3`. | [#4379](https://github.com/opengeos/GeoLibre/pull/4379) |
 | **Luna-Translator**<br>8.7k stars | Downloaded subtitles were cut after "St." and "Dr.", in the middle of a sentence. | [#238](https://github.com/VUILabsAI/Luna-Translator/pull/238) |
+| **ACE Music** (AI music)<br>8.6k stars | A song of 1:59.7 was shown as 1:60. | [#345](https://github.com/ACE-Music/ACE-Music-V1-Flash/pull/345) |
 | **folium** (maps in Python)<br>7.4k stars | The map with a time slider in the documentation showed January 1970 instead of 2016 to 2019. | [#2537](https://github.com/python-visualization/folium/pull/2537) |
+| **LibreCAD** (2D drawings)<br>6.8k stars | Files for laser cutters lost the rotation, size and rows of repeated parts. | [#3467](https://github.com/LibreCAD/LibreCAD/pull/3467) |
 | **docx** (Word files in JavaScript)<br>6k stars | Arabic and Hebrew paragraphs from a web page were indented on the wrong side. | [#4076](https://github.com/dolanmiu/docx/pull/4076) |
 | **audio.cpp** (speech and audio AI)<br>5.2k stars | Subtitle times were guessed from the length of the text instead of taken from the speech. | [#1962](https://github.com/0xShug0/audio.cpp/pull/1962) |
 | **gptme** (AI agent)<br>4.6k stars | Chats with Russian or Chinese names were all exported as `-.md`. | [#7599](https://github.com/gptme/gptme/pull/7599) |
 | **Excel MCP server**<br>4.4k stars | Text formulas cut one character too many after the letter "ß". | [#409](https://github.com/haris-musa/excel-mcp-server/pull/409) |
 | **GTSAM** (robot mapping)<br>3.8k stars | Showing a robot's path froze the program with the default settings. | [#3096](https://github.com/borglab/gtsam/pull/3096) |
 | **Traccar** (GPS tracking, web app)<br>1.2k stars | Reports could not be saved to Excel when two vehicles had similar long names. | [#2185](https://github.com/traccar/traccar-web/pull/2185) |
+| **Happy Hare** (multi-color 3D printing)<br>1.1k stars | 55.97 seconds was shown as 55.10 in the statistics. | [#1750](https://github.com/moggieuk/Happy-Hare/pull/1750) |
 
 More pull requests are in review.
