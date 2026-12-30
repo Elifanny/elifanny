@@ -8,10 +8,12 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 
 | Project | What was broken | Pull request |
 |---|---|---|
+| **Graphify** (code maps for AI agents)<br>167k stars | Classes with Russian, Chinese or Greek names lost their links or were linked to the wrong class. | [#6372](https://github.com/Graphify-Labs/graphify/pull/6372), shipped in [0.9.139](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.139) |
 | **claude-mem**<br>124k stars | Searching for a whole month or year left out almost everything inside it. | [#8319](https://github.com/thedotmack/claude-mem/pull/8319) |
 | **claude-mem**<br>124k stars | File search missed names such as `Résumé.md` or `회의록.md` when the disk stores letters and accents separately, as macOS can. | [#8316](https://github.com/thedotmack/claude-mem/pull/8316) |
 | **claude-mem**<br>124k stars | Search in archived conversations found nothing for words in Chinese and Japanese. | [#8310](https://github.com/thedotmack/claude-mem/pull/8310) |
 | **CowAgent** (AI assistant)<br>49k stars | Files with accented, Cyrillic or Korean names could not be opened from a reply. | [#4701](https://github.com/zhayujie/CowAgent/pull/4701) |
+| **CowAgent** (AI assistant)<br>49k stars | Searching for `отчёт` did not find the file `Отчёт за декабрь.md`. | [#4768](https://github.com/zhayujie/CowAgent/pull/4768) |
 | **kitty** (terminal)<br>36k stars | Picking a link with the keyboard added a character that follows it, such as `<` or a quote. | [#11257](https://github.com/kovidgoyal/kitty/pull/11257) |
 | **OpenMausBot** (AI agent)<br>33k stars | CSV files saved by Excel with semicolons, as in Germany or France, opened as one column or not at all. | [#11003](https://github.com/milind-soni/OpenMausBot/pull/11003) |
 | **KOReader** (e-book reader)<br>32k stars | 105 hours of reading time were shown as 15 hours. | [#16651](https://github.com/koreader/koreader/pull/16651) |
@@ -27,6 +29,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **Dozzle** (Docker logs)<br>15k stars | MySQL 8 startup lines were hidden inside the warning before them. | [#5996](https://github.com/amir20/dozzle/pull/5996) |
 | **PPSSPP** (PSP emulator)<br>15k stars | The on-screen keyboard could not write many everyday Korean words. | [#23664](https://github.com/hrydgard/ppsspp/pull/23664) |
 | **PPSSPP** (PSP emulator)<br>15k stars | Game search was case-sensitive for Cyrillic, Greek and accented letters. | [#23669](https://github.com/hrydgard/ppsspp/pull/23669) |
+| **PlantUML** (diagrams from text)<br>13k stars | On a computer in America, timing diagrams showed every date one day early. | [#3185](https://github.com/plantuml/plantuml/pull/3185) |
 | **pi-web** (web UI for a coding agent)<br>9.8k stars | Version 1.10 in a file was shown as 1.1. | [#2409](https://github.com/agegr/pi-web/pull/2409) |
 | **pi-web** (web UI for a coding agent)<br>9.8k stars | One click on a switch rewrote an agent's settings file and deleted its comments. | [#2457](https://github.com/agegr/pi-web/pull/2457) |
 | **GeoLibre** (maps and GIS)<br>9.5k stars | Form questions in Russian, Chinese or Arabic became columns named `field_2`, `field_3`. | [#4379](https://github.com/opengeos/GeoLibre/pull/4379) |
