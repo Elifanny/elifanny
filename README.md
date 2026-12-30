@@ -15,9 +15,11 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **kitty** (terminal)<br>36k stars | Picking a link with the keyboard added a character that follows it, such as `<` or a quote. | [#11257](https://github.com/kovidgoyal/kitty/pull/11257) |
 | **OpenMausBot** (AI agent)<br>33k stars | CSV files saved by Excel with semicolons, as in Germany or France, opened as one column or not at all. | [#11003](https://github.com/milind-soni/OpenMausBot/pull/11003) |
 | **KOReader** (e-book reader)<br>32k stars | 105 hours of reading time were shown as 15 hours. | [#16651](https://github.com/koreader/koreader/pull/16651) |
+| **Actual Budget** (personal finance)<br>31k stars | Russian and Central European bank statements were imported with unreadable payee names. | [#10202](https://github.com/actualbudget/actual/pull/10202) |
 | **Readest** (e-book reader)<br>28k stars | Book descriptions lost letters in the list view: "Café" was shown as "Caf". | [#9924](https://github.com/readest/readest/pull/9924) |
 | **calibre** (e-book manager)<br>27k stars | Smart quotes turned the wrong way after italic text. | [#3649](https://github.com/kovidgoyal/calibre/pull/3649) |
 | **fastfetch**<br>26k stars | The week number changed on the weekday of 1 January instead of on Monday. | [#2921](https://github.com/fastfetch-cli/fastfetch/pull/2921) |
+| **AutoClip** (AI video clipping)<br>26k stars | The "peak creative hour" was counted in UTC instead of the viewer's time zone. | [#1474](https://github.com/zhouxiaoka/autoclip/pull/1474) |
 | **Buzz** (offline transcription)<br>24k stars | Subtitles of `wedding_speech.mp4` were saved over the ones of `wedding.mp4`. | [#1786](https://github.com/chidiwilliams/buzz/pull/1786) |
 | **pyvideotrans** (video translation)<br>20k stars | Russian, Greek and Polish subtitles were cut in the middle of a word. | [#1669](https://github.com/jianchang512/pyvideotrans/pull/1669) |
 | **ImageMagick**<br>18k stars | Arabic and Hebrew captions came out as an empty picture. | [#9309](https://github.com/ImageMagick/ImageMagick/pull/9309) |
@@ -34,6 +36,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **folium** (maps in Python)<br>7.4k stars | The map with a time slider in the documentation showed January 1970 instead of 2016 to 2019. | [#2537](https://github.com/python-visualization/folium/pull/2537) |
 | **folium** (maps in Python)<br>7.4k stars | The time slider showed the day before to readers in America. | [#2543](https://github.com/python-visualization/folium/pull/2543) |
 | **LibreCAD** (2D drawings)<br>6.8k stars | Files for laser cutters lost the rotation, size and rows of repeated parts. | [#3467](https://github.com/LibreCAD/LibreCAD/pull/3467) |
+| **ZoneMinder** (security cameras)<br>6k stars | A downloaded video showed one recording twice and left out the other when their names matched. | [#9305](https://github.com/ZoneMinder/zoneminder/pull/9305) |
 | **docx** (Word files in JavaScript)<br>6k stars | Arabic and Hebrew paragraphs from a web page were indented on the wrong side. | [#4076](https://github.com/dolanmiu/docx/pull/4076) |
 | **audio.cpp** (speech and audio AI)<br>5.2k stars | Subtitle times were guessed from the length of the text instead of taken from the speech. | [#1962](https://github.com/0xShug0/audio.cpp/pull/1962) |
 | **audio.cpp** (speech and audio AI)<br>5.2k stars | Subtitles were split inside numbers such as 1,250,000. | [#1975](https://github.com/0xShug0/audio.cpp/pull/1975) |
