@@ -37,6 +37,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **folium** (maps in Python)<br>7.4k stars | The time slider showed the day before to readers in America. | [#2543](https://github.com/python-visualization/folium/pull/2543) |
 | **LibreCAD** (2D drawings)<br>6.8k stars | Files for laser cutters lost the rotation, size and rows of repeated parts. | [#3467](https://github.com/LibreCAD/LibreCAD/pull/3467) |
 | **ZoneMinder** (security cameras)<br>6k stars | A downloaded video showed one recording twice and left out the other when their names matched. | [#9305](https://github.com/ZoneMinder/zoneminder/pull/9305) |
+| **ZoneMinder** (security cameras)<br>6k stars | Names of camera groups in Thai, Hindi and Bengali lost their vowels. | [#9354](https://github.com/ZoneMinder/zoneminder/pull/9354) |
 | **docx** (Word files in JavaScript)<br>6k stars | Arabic and Hebrew paragraphs from a web page were indented on the wrong side. | [#4076](https://github.com/dolanmiu/docx/pull/4076) |
 | **audio.cpp** (speech and audio AI)<br>5.2k stars | Subtitle times were guessed from the length of the text instead of taken from the speech. | [#1962](https://github.com/0xShug0/audio.cpp/pull/1962) |
 | **audio.cpp** (speech and audio AI)<br>5.2k stars | Subtitles were split inside numbers such as 1,250,000. | [#1975](https://github.com/0xShug0/audio.cpp/pull/1975) |
