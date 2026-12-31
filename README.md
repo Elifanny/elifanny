@@ -18,6 +18,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **OpenMausBot** (AI agent)<br>33k stars | CSV files saved by Excel with semicolons, as in Germany or France, opened as one column or not at all. | [#11003](https://github.com/milind-soni/OpenMausBot/pull/11003) |
 | **KOReader** (e-book reader)<br>32k stars | 105 hours of reading time were shown as 15 hours. | [#16651](https://github.com/koreader/koreader/pull/16651) |
 | **Actual Budget** (personal finance)<br>31k stars | Russian and Central European bank statements were imported with unreadable payee names. | [#10202](https://github.com/actualbudget/actual/pull/10202) |
+| **Text-to-CAD** (3D models with AI)<br>30k stars | Search could not find models saved on a Mac with й, ä or Korean letters in the name. | [#1143](https://github.com/earthtojake/text-to-cad/pull/1143) |
 | **Readest** (e-book reader)<br>28k stars | Book descriptions lost letters in the list view: "Café" was shown as "Caf". | [#9924](https://github.com/readest/readest/pull/9924) |
 | **calibre** (e-book manager)<br>27k stars | Smart quotes turned the wrong way after italic text. | [#3649](https://github.com/kovidgoyal/calibre/pull/3649) |
 | **fastfetch**<br>26k stars | The week number changed on the weekday of 1 January instead of on Monday. | [#2921](https://github.com/fastfetch-cli/fastfetch/pull/2921) |
