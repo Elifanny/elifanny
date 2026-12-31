@@ -8,10 +8,12 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 
 | Project | What was broken | Pull request |
 |---|---|---|
+| **Oh My Zsh** (terminal setup)<br>192k stars | On a Mac, 2 hours 5 minutes of battery were shown as `2:5` instead of `2:05`. | [#14412](https://github.com/ohmyzsh/ohmyzsh/pull/14412) |
 | **Graphify** (code maps for AI agents)<br>167k stars | Classes with Russian, Chinese or Greek names lost their links or were linked to the wrong class. | [#6372](https://github.com/Graphify-Labs/graphify/pull/6372), shipped in [0.9.139](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.139) |
 | **claude-mem**<br>124k stars | Searching for a whole month or year left out almost everything inside it. | [#8319](https://github.com/thedotmack/claude-mem/pull/8319) |
 | **claude-mem**<br>124k stars | File search missed names such as `Résumé.md` or `회의록.md` when the disk stores letters and accents separately, as macOS can. | [#8316](https://github.com/thedotmack/claude-mem/pull/8316) |
 | **claude-mem**<br>124k stars | Search in archived conversations found nothing for words in Chinese and Japanese. | [#8310](https://github.com/thedotmack/claude-mem/pull/8310) |
+| **OpenMAIC** (AI classroom)<br>50k stars | Dates on charts imported from PowerPoint were shown as numbers such as 46023. | [#2930](https://github.com/THU-MAIC/OpenMAIC/pull/2930) |
 | **CowAgent** (AI assistant)<br>49k stars | Files with accented, Cyrillic or Korean names could not be opened from a reply. | [#4701](https://github.com/zhayujie/CowAgent/pull/4701) |
 | **CowAgent** (AI assistant)<br>49k stars | Searching for `отчёт` did not find the file `Отчёт за декабрь.md`. | [#4768](https://github.com/zhayujie/CowAgent/pull/4768) |
 | **kitty** (terminal)<br>36k stars | Picking a link with the keyboard added a character that follows it, such as `<` or a quote. | [#11257](https://github.com/kovidgoyal/kitty/pull/11257) |
