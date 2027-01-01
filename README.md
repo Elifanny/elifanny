@@ -26,6 +26,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **fastfetch**<br>26k stars | The week number changed on the weekday of 1 January instead of on Monday. | [#2921](https://github.com/fastfetch-cli/fastfetch/pull/2921) |
 | **AutoClip** (AI video clipping)<br>26k stars | The "peak creative hour" was counted in UTC instead of the viewer's time zone. | [#1474](https://github.com/zhouxiaoka/autoclip/pull/1474) |
 | **Buzz** (offline transcription)<br>24k stars | Subtitles of `wedding_speech.mp4` were saved over the ones of `wedding.mp4`. | [#1786](https://github.com/chidiwilliams/buzz/pull/1786) |
+| **Buzz** (offline transcription)<br>24k stars | "Extract speech" on `wedding.mp4` overwrote and deleted the user's own `wedding_speech.mp3`. | [#1789](https://github.com/chidiwilliams/buzz/pull/1789) |
 | **pyvideotrans** (video translation)<br>20k stars | Russian, Greek and Polish subtitles were cut in the middle of a word. | [#1669](https://github.com/jianchang512/pyvideotrans/pull/1669) |
 | **ImageMagick**<br>18k stars | Arabic and Hebrew captions came out as an empty picture. | [#9309](https://github.com/ImageMagick/ImageMagick/pull/9309) |
 | **NiceGUI** (web apps in Python)<br>16k stars | Limits for dragging 3D objects failed as soon as they used `Math.max` or another function. | [#6725](https://github.com/zauberzeug/nicegui/pull/6725) |
