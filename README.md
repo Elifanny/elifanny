@@ -16,6 +16,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **OpenMAIC** (AI classroom)<br>50k stars | Dates on charts imported from PowerPoint were shown as numbers such as 46023. | [#2930](https://github.com/THU-MAIC/OpenMAIC/pull/2930) |
 | **CowAgent** (AI assistant)<br>49k stars | Files with accented, Cyrillic or Korean names could not be opened from a reply. | [#4701](https://github.com/zhayujie/CowAgent/pull/4701) |
 | **CowAgent** (AI assistant)<br>49k stars | Searching for `отчёт` did not find the file `Отчёт за декабрь.md`. | [#4768](https://github.com/zhayujie/CowAgent/pull/4768) |
+| **Trilium** (notes)<br>39k stars | Scripts did not start when the notes inside them had Russian or Chinese titles. | [#13398](https://github.com/TriliumNext/Trilium/pull/13398) |
 | **kitty** (terminal)<br>36k stars | Picking a link with the keyboard added a character that follows it, such as `<` or a quote. | [#11257](https://github.com/kovidgoyal/kitty/pull/11257) |
 | **OpenMausBot** (AI agent)<br>33k stars | CSV files saved by Excel with semicolons, as in Germany or France, opened as one column or not at all. | [#11003](https://github.com/milind-soni/OpenMausBot/pull/11003) |
 | **KOReader** (e-book reader)<br>32k stars | 105 hours of reading time were shown as 15 hours. | [#16651](https://github.com/koreader/koreader/pull/16651) |
@@ -34,6 +35,7 @@ I fix bugs in open-source projects. I work with Claude and say so in every pull 
 | **PPSSPP** (PSP emulator)<br>15k stars | The on-screen keyboard could not write many everyday Korean words. | [#23664](https://github.com/hrydgard/ppsspp/pull/23664) |
 | **PPSSPP** (PSP emulator)<br>15k stars | Game search was case-sensitive for Cyrillic, Greek and accented letters. | [#23669](https://github.com/hrydgard/ppsspp/pull/23669) |
 | **PlantUML** (diagrams from text)<br>13k stars | On a computer in America, timing diagrams showed every date one day early. | [#3185](https://github.com/plantuml/plantuml/pull/3185) |
+| **Lutris** (games on Linux)<br>10k stars | "Ведьмак 3" and "Готика 3" got the same ID, so they shared a cover. | [#7149](https://github.com/lutris/lutris/pull/7149) |
 | **pi-web** (web UI for a coding agent)<br>9.8k stars | Version 1.10 in a file was shown as 1.1. | [#2409](https://github.com/agegr/pi-web/pull/2409) |
 | **pi-web** (web UI for a coding agent)<br>9.8k stars | One click on a switch rewrote an agent's settings file and deleted its comments. | [#2457](https://github.com/agegr/pi-web/pull/2457) |
 | **GeoLibre** (maps and GIS)<br>9.5k stars | Form questions in Russian, Chinese or Arabic became columns named `field_2`, `field_3`. | [#4379](https://github.com/opengeos/GeoLibre/pull/4379) |
